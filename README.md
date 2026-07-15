@@ -1,18 +1,18 @@
-# Catch Up Academy - Educational Support App
+# Catch Up Academy – Educational Support App
 
-An iOS application designed to support students affected by COVID-19 learning disruptions by providing a more accessible and supportive educational experience.
+An iOS educational support application designed to help students recover from learning disruptions caused by the COVID-19 pandemic. The application focuses on creating an engaging, accessible, and user-centered learning experience.
 
-## Overview
+## Project Overview
 
-The COVID-19 pandemic created significant learning challenges for students due to school closures, remote learning, and disruptions in traditional education. Catch Up Academy was designed to help students regain academic progress through a supportive and user-centered learning experience.
+Catch Up Academy was developed as part of a Software Engineering course at The University of Texas at Dallas. The project addressed the educational challenges many students faced due to school closures and remote learning by designing a mobile application that supports academic recovery and personalized learning.
 
 ## Features
 
-- Designed mobile app interfaces using Figma
-- Developed iOS application features using Swift
-- Created a student-focused learning experience
-- Organized educational resources and progress tracking
-- Applied user-centered design principles
+- Designed an intuitive mobile user interface using Figma
+- Developed iOS application functionality using Swift
+- Created user-centered workflows to improve accessibility and usability
+- Organized educational resources to support student learning
+- Designed interactive screens and navigation for a seamless user experience
 
 ## Technologies
 
@@ -22,13 +22,32 @@ The COVID-19 pandemic created significant learning challenges for students due t
 - iOS Development
 - UI/UX Design
 
-## Design Process
+## Interactive Prototype
 
-- Identified challenges faced by students impacted by COVID-19 learning disruptions
-- Designed wireframes and user interfaces in Figma
-- Developed app functionality using Swift
-- Tested and refined the experience based on user needs
+View the interactive Figma prototype:
 
-## Team Project
+**https://www.figma.com/proto/83DMiM6OzgzVJn7lL9MoiA/Catch-Up-Academy?type=design&node-id=2-2&t=46eUeyI0EIQahQbe-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A2&mode=design**
 
-Developed as part of a Software Engineering course project.
+## Skills Demonstrated
+
+- Software Engineering
+- Mobile Application Development
+- User Interface (UI) Design
+- User Experience (UX) Design
+- Prototyping
+- Team Collaboration
+- Problem Solving
+
+## Team
+
+This project was completed as a collaborative Software Engineering course project.
+
+**Team Members**
+- Ryan Nelson
+- Nate Brown
+- Danya Almintakh
+
+## Course
+
+**Software Engineering**  
+The University of Texas at Dallas
